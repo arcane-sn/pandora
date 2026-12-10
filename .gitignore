@@ -5,3 +5,8 @@ frontend/dist
 content-screenshot/
 graphify-out/
 .DS_Store
+deploy/
+docs/
+SPEC.md
+BUILD-BRIEF.md
+BRIEF-TUNNEL.md
