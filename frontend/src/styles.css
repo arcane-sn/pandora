@@ -1,0 +1,18 @@
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+
+kbd {
+  background: #151823; border: 1px solid #2b3042; border-bottom-width: 2px; border-radius: 5px;
+  padding: 0 5px; font-size: 11px; font-family: "JetBrains Mono Variable", ui-monospace, monospace; color: #c6c9d4;
+}
+
+/* Scrollbar tipis sesuai tema. Firefox memakai scrollbar-color, Chrome/Safari memakai ::-webkit-scrollbar. */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: #2b3042 transparent; }
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2b3042; border-radius: 6px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background-color: #3d4460; }
+
+::selection { background: rgba(108, 106, 245, .45); }

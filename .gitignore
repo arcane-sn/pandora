@@ -1,0 +1,7 @@
+node_modules
+data/
+frontend/dist
+.env
+content-screenshot/
+graphify-out/
+.DS_Store

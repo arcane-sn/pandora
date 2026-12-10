@@ -1,0 +1,21 @@
+{
+  "name": "pandora",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "workspaces": [
+    "backend",
+    "frontend",
+    "mcp"
+  ],
+  "scripts": {
+    "dev:be": "npm run dev -w backend",
+    "dev:fe": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "start": "npm run start -w backend",
+    "test": "npm test -w backend && npm test -w frontend && npm test -w mcp"
+  }
+}
